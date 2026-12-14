@@ -9,23 +9,23 @@ class Gyro < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.1/gyro_1.46.1_darwin_arm64.tar.gz"
-      sha256 "b3d7f761dffc1d87688b0adc4f2adf4848254fb4181d5854f67461467eaa40cd"
+      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.2/gyro_1.46.2_darwin_arm64.tar.gz"
+      sha256 "4059e5741634cb2d862af09c23bcb0556108debfc9f66b18fc690e1950ac2a40"
     end
     on_intel do
-      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.1/gyro_1.46.1_darwin_amd64.tar.gz"
-      sha256 "e1e0295a63813e5b29d31442e0a2be4c762899fd8585796991c85fd5ccdf1bc2"
+      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.2/gyro_1.46.2_darwin_amd64.tar.gz"
+      sha256 "525b00453de4847f7a066b4a54d8c5fc2b2ad32b35fb4f4af3003977204b002d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.1/gyro_1.46.1_linux_arm64.tar.gz"
-      sha256 "96c20a9e8d756529fc90727da21554c65c43453e33fd6884c9ccbda1d3805854"
+      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.2/gyro_1.46.2_linux_arm64.tar.gz"
+      sha256 "d9c3c246ba88bdd243014175dbd898abb2642660f3b314a6f8098dd999d07a52"
     end
     on_intel do
-      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.1/gyro_1.46.1_linux_amd64.tar.gz"
-      sha256 "5ff43504925bac9460b36d5d7158e54fc9bf45535eeb625060cdc25b2879fdef"
+      url "https://github.com/Gyro-Hosting/gyro-cli/releases/download/v1.46.2/gyro_1.46.2_linux_amd64.tar.gz"
+      sha256 "d991cc32f424c66f53d6764d920fda12c057e7b6aa14d9656800b4b0c10c5c23"
     end
   end
 
